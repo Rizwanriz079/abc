@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1795845193403,
+      "tag": "0000_tearful_shiver_man",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1796031385817,
+      "tag": "0001_sticky_champions",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1796720391452,
+      "tag": "0002_employee_sequence",
+      "breakpoints": true
+    }
+  ]
+}

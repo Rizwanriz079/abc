@@ -1,0 +1,69 @@
+.fwdoc,.fwdoc-form,.fwdoc-share{display:grid;gap:16px;min-width:0}
+.fwdoc{color:#30283c}.fwdoc .fwdoc-back,.fwdoc-form .link{display:flex;align-items:center;gap:5px;justify-self:start}
+.fwdoc-head,.fwdoc-filter{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.fwdoc-head h2,.fwdoc-form h2{font-size:20px;letter-spacing:-.04em;margin:0}.fwdoc h3{font-size:15px;margin:0}
+.fwdoc-status{display:inline-block;padding:3px 8px;font-size:11px;border-radius:14px;font-weight:650;color:#645b6e;background:#f1edf4}.fwdoc-status.Issued{color:#60439c;background:#eee9fa}.fwdoc-status.Accepted{color:#32684e;background:#e1f1e7}
+.fwdoc-sub{display:block;color:#6b6075;font-size:11px}
+.fwdoc-filter{margin:18px 0}.fwdoc-filter>div{display:flex;gap:4px;padding:3px;border-radius:7px;background:#f2eff6}
+.fwdoc-filter button{padding:7px 11px;border:0;background:transparent;border-radius:5px;color:#61566c;font:600 12px/1.4 inherit;font-family:inherit}
+.fwdoc-filter button[aria-pressed=true]{background:white;color:#5437a5;box-shadow:0 1px 4px #2a21331a}
+.fwdoc-empty{text-align:center;padding:35px 15px;color:#746880}.fwdoc-empty p,.fwdoc-share p,.fwdoc-head p{margin:0}
+.fwdoc-form{max-width:850px;width:100%}.fwdoc-fields,.fwdoc-brand-grid,.fwdoc-preview{display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr));min-width:0}.fwdoc-preview{grid-template-columns:minmax(0,1fr) minmax(210px,27%);align-items:start}.fwdoc-brand-grid{align-items:start}
+.fwdoc-field{display:grid;gap:4px;min-width:0}.fwdoc-field>span{font-size:12px;font-weight:650;color:#51485e}
+.fwdoc-field input,.fwdoc-field select,.fwdoc-field textarea{max-width:100%;width:100%;min-width:0;border:1px solid #d9d2e3;background:#fdfcfe;color:#312939;padding:8px 10px;font-size:13px;min-height:38px;border-radius:6px}
+.fwdoc-field textarea{resize:vertical;min-height:62px}.fwdoc-field input[type=color]{padding:3px}
+.fwdoc-line{display:grid;grid-template-columns:minmax(120px,1fr) minmax(60px,90px) minmax(85px,130px) auto;gap:9px;align-items:end}
+.fwdoc-remove{height:37px;width:35px;display:grid;place-items:center;border:1px solid #ded5e7;background:white;color:#8f556f;border-radius:5px}
+.fwdoc-rule{border-top:1px solid #e5dfeb;padding-top:17px}.fwdoc-draft-total,.fwdoc-note{padding:11px 14px;background:#f2edf9;color:#594275;border-radius:6px}
+.fwdoc-draft-total{display:flex;justify-content:space-between}.fwdoc-note{margin:0;font-size:13px}
+.fwdoc-details{border:1px solid #e3dce9;border-radius:7px;padding:12px}.fwdoc-details summary{cursor:pointer;font-weight:600}.fwdoc-details .fwdoc-fields{margin:12px 0 0}
+.fwdoc-upload{display:flex;gap:9px;align-items:center;border:1px dashed #d4cbe0;padding:9px;border-radius:7px}.fwdoc-upload label{flex:1}.fwdoc-upload img{width:50px;height:40px;object-fit:contain}.fwdoc-upload input{padding:0;font-size:11px;border:0;min-height:23px;background:transparent}
+.fwdoc-preview-label{margin:0 0 10px!important}.fwdoc-share{gap:10px}.fwdoc-share a{justify-content:flex-start;text-decoration:none}.fwdoc-share p{font-size:13px;color:#706579}
+.fwdoc-paper{--paper-accent:#6541cf;padding:clamp(18px,2.8vw,38px);border:1px solid #dedbe3;border-top:6px solid var(--paper-accent);background:white;color:#28252d;box-shadow:0 3px 15px #30213e0a;font:13px/1.5 Arial,sans-serif;overflow-wrap:anywhere}
+.fwdoc-paper :is(h2,h3,h4,p){margin:0}.fwdoc-paper p{white-space:pre-line;color:#5d5863;font-size:12px}
+.fwdoc-paper header,.fwdoc-to{display:flex;justify-content:space-between;align-items:flex-start;gap:15px}.fwdoc-paper header{border-bottom:1px solid #dbd7e1;padding-bottom:22px}.fwdoc-logo{max-width:140px;max-height:57px;object-fit:contain;margin-bottom:6px}
+.fwdoc-paper header>div{min-width:0}.fwdoc-paper header h3{font:650 19px/1.3 Arial,sans-serif}
+.fwdoc-title{text-align:right;max-width:54%}.fwdoc-paper .fwdoc-title h2{font:500 clamp(23px,2.5vw,36px)/1.05 Arial,sans-serif;color:var(--paper-accent);letter-spacing:-.055em;margin:4px 0}
+.fwdoc-paper small{font:650 10px/1.5 Arial,sans-serif;letter-spacing:.07em;text-transform:uppercase;color:#716c76}
+.fwdoc-to{padding:17px 0 22px}.fwdoc-to>div:last-child{text-align:right}.fwdoc-to b{display:block}
+.fwdoc-paper table{width:100%;border-collapse:collapse;font:12px/1.45 Arial,sans-serif}.fwdoc-paper th,.fwdoc-paper td{padding:9px 5px;border-bottom:1px solid #dedbe1;background:white;text-align:right;vertical-align:top;font-weight:400}.fwdoc-paper th{font-size:9.5px;font-weight:650;letter-spacing:.04em;background:#f3f1f5;white-space:normal;text-transform:uppercase}.fwdoc-paper :is(td,th):first-child{text-align:left;width:43%}
+.fwdoc-sum,.fwdoc-small-sum{display:flex;justify-content:flex-end;align-items:baseline;gap:20px;margin:10px 0 0}.fwdoc-sum b{font-size:22px;color:var(--paper-accent);letter-spacing:-.035em}.fwdoc-small-sum{font-size:12px;margin-top:1px}
+.fwdoc-copy,.fwdoc-sign{margin:18px 0}.fwdoc-copy h4{font-size:12px;margin-bottom:5px}
+.fwdoc-sign img{max-width:135px;max-height:55px;object-fit:contain;display:block}.fwdoc-sign b{font-size:11px}
+.fwdoc-paper footer{margin-top:25px;border-top:1px solid #e0dce5;padding-top:12px;display:flex;align-items:center;gap:8px;color:#67616c;font-size:10px;white-space:pre-line}.fwdoc-paper footer img{max-width:70px;max-height:31px;object-fit:contain}.fwdoc-paper footer span:last-child{margin-left:auto;white-space:nowrap}
+.fwdoc-paper.theme-editorial{border-top-width:1px}.theme-editorial header{border-bottom:2px solid var(--paper-accent)}.fwdoc-paper.theme-editorial .fwdoc-title h2,.fwdoc-paper.theme-editorial header h3{font-family:Georgia,serif}
+.fwdoc-paper.theme-minimal{border-top:1px solid #dedbe3}.theme-minimal header{border:0}.theme-minimal th{background:white;border-block:1px solid var(--paper-accent)}
+.fwdoc-print{display:none}
+@media(max-width:1000px){.fwdoc-preview,.fwdoc-brand-grid{grid-template-columns:1fr}.fwdoc-share{display:flex;flex-wrap:wrap;align-items:center}.fwdoc-share p{flex-basis:100%}}
+@media(max-width:540px){.fwdoc-fields{grid-template-columns:1fr}.fwdoc-line{grid-template-columns:1fr 1fr auto}.fwdoc-line>.fwdoc-field:first-child{grid-column:1/-1}.fwdoc-filter input{width:100%}.fwdoc-paper{padding:14px}.fwdoc-paper th,.fwdoc-paper td{padding:5px 3px;font-size:10px}.fwdoc-paper header h3{font-size:16px}.fwdoc-logo{max-width:100px}}
+@media print{@page{size:A4;margin:14mm}body:has(>.fwdoc-print)>*:not(.fwdoc-print){display:none!important}body:has(>.fwdoc-print){background:white!important;height:auto!important;min-height:0!important}body>.fwdoc-print{display:block!important}.fwdoc-print .fwdoc-paper{box-shadow:none;border:0;border-top:4px solid var(--paper-accent);padding:7mm 0 0;print-color-adjust:exact;-webkit-print-color-adjust:exact}.fwdoc-print .theme-minimal,.fwdoc-print .theme-editorial{border-top:0}.fwdoc-print .fwdoc-title h2{font-size:27pt}.fwdoc-print thead{display:table-header-group}.fwdoc-print tr,.fwdoc-print footer,.fwdoc-print .fwdoc-sign,.fwdoc-print .fwdoc-sum,.fwdoc-print .fwdoc-copy{break-inside:avoid}}
+
+/* Executive brings the total and document identity forward. */
+.theme-executive header{border-bottom:3px double var(--paper-accent)}
+.theme-executive .fwdoc-title{border-inline-start:4px solid var(--paper-accent);padding-inline-start:1em}
+.theme-executive .fwdoc-sum{padding:10px 12px;background:#f1f2f4}
+.theme-executive thead th{background:#263044;color:white}
+
+/* Ledger keeps itemised prices easy to scan across rows. */
+.theme-ledger table{font-variant-numeric:tabular-nums}
+.theme-ledger th,.theme-ledger td{border:1px solid #c7cad0}
+.theme-ledger tbody tr:nth-child(even) td{background:#f4f5f7}
+.theme-ledger .fwdoc-sum{border-block:1px solid #757b83;padding-block:6px}
+
+/* Architect uses a ruled header and a project-style recipient block. */
+.theme-architect header{border:1px solid var(--paper-accent);padding:12px}
+.theme-architect .fwdoc-title small,.theme-architect thead th{font-family:monospace;letter-spacing:.09em}
+.theme-architect .fwdoc-to{border-inline-start:3px solid var(--paper-accent);padding-inline-start:12px}
+.theme-architect thead th{border-bottom:2px solid var(--paper-accent);background:white}
+
+/* Letterhead stacks the sender above the document title. */
+.theme-letterhead header{display:block;text-align:center}
+.theme-letterhead header img{margin-inline:auto}
+.theme-letterhead .fwdoc-title{margin-top:15px}
+.theme-letterhead .fwdoc-title h2{font-family:Georgia,serif}
+.theme-letterhead footer{border-top:2px solid var(--paper-accent)}
+
+.fwdoc-compose{display:grid;gap:22px;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:start}
+.fwdoc-compose .fwdoc-form{max-width:none}
+.fwdoc-live{min-width:0;display:grid;gap:12px}
+@media(max-width:1190px){.fwdoc-compose{grid-template-columns:1fr}}

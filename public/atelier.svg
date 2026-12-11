@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="222" viewBox="0 0 560 222" fill="none" role="img" aria-label="Architectural study of an arched interior with a lounge chair, fluted plinth and sculptural tree">
+<defs>
+  <pattern id="floor" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(73)"><path d="M0 0v8" stroke="#718464" stroke-width=".48"/></pattern>
+  <pattern id="flutes" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M.7 0v5m2-5v5" stroke="#768468" stroke-width=".7"/></pattern>
+  <pattern id="cut" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0v4" stroke="#748267" stroke-width="1"/></pattern>
+  <g id="leaf"><path d="M0 0Q5-10 15-10Q11-2 0 0Z" fill="#899777" stroke="#63765c" stroke-width=".65"/><path d="m1-1 11-7" stroke="#c5ccaf" stroke-width=".55"/></g>
+  <g id="bough"><path d="M0 0q11-14 20-38" stroke="#687958"/><use href="#leaf" transform="translate(5 -8) rotate(-7)"/><use href="#leaf" transform="translate(10 -17) rotate(-115) scale(.82)"/><use href="#leaf" transform="translate(12 -21) rotate(-13) scale(.93)"/><use href="#leaf" transform="translate(17 -32) rotate(-45) scale(.78)"/></g>
+</defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+<g stroke="#9ba88d" stroke-width=".7" opacity=".65" stroke-dasharray="3 4"><path d="M80 186h447M152 12v173M305 6v178M493 6v166M63 201l322-52M245 221l260-51"/></g>
+<!-- two intersecting gallery walls -->
+<path d="M128 160V45l179-32v136Z" fill="#dce3c8" stroke="#6f8062"/>
+<path d="M307 13l164 21v127l-164-12Z" fill="#ecedda" stroke="#6f8062"/>
+<path d="m128 45 179-33 165 21v5L307 18 128 50Z" fill="#d3dbbd" stroke="#7f8b6f" stroke-width=".8"/>
+<path d="M130 156l177-13 163 12v6l-163-12-177 13Z" fill="#c7d0b5" stroke="#788868" stroke-width=".7"/>
+<path d="m127 162 180-13 165 12-190 42-170-25Z" fill="#e3e7d1" stroke="#788868"/>
+<path d="m128 163 180-12 161 11-187 38-168-23Z" fill="url(#floor)" opacity=".65"/>
+<g stroke="#92a082" stroke-width=".7"><path d="m159 166 185-14m-145 20 184-17m-141 23 179-21m-133 26 156-23m-289 0 167 33m-106-38 160 26m-99-30 151 20"/></g>
+<!-- arched niches -->
+<g stroke="#718066">
+<path d="M152 155V90c0-37 50-45 50-8v68Z" fill="#b6c2a2"/>
+<path d="M159 153V92c0-32 35-38 35-8v67" fill="#e4e8d1"/>
+<path d="M203 150V77c0-45 66-54 66-10v78Z" fill="#b5c2a1"/>
+<path d="M211 149V78c0-39 49-45 49-10v77" fill="#e9ecda"/>
+<g stroke-width=".65" opacity=".6"><path d="M165 132l29-4m-29 7 29-4m22-58v63m4-70v68m3-72v71m4-75v75m4-76v76m4-76v76m4-76v75m4-75v74m4-72v71m4-69v69"/></g>
+</g>
+<!-- framed wall print -->
+<g stroke="#819075" stroke-width=".8"><path d="m330 41 48 5v62l-48-3Z" fill="#d5dcbf"/><path d="m333 45 42 4v55l-42-3Z" fill="#e7ead5"/><path d="m340 90 27 2V70c-1-13-19-13-20 0v16" fill="#afbc9a"/><path d="m341 95 26 2m-21-28c0-13 17-17 22-3" /></g>
+<!-- bench and fluted plinth -->
+<g stroke="#65765e" stroke-width="1"><path d="m307 139 42-5 42 5-43 8Z" fill="#e7e9d2"/><path d="m307 139 41 8v27l-41-9Z" fill="#c4cfad"/><path d="m348 147 43-8v25l-43 10Z" fill="#d6dec3"/><path d="m307 139 41 8v27l-41-9Zm41 8 43-8v25l-43 10Z" fill="url(#flutes)"/></g>
+<!-- vase -->
+<path d="M344 135q-8-4-7-11 0-5 7-12l1-7 7 1v8q7 6 7 13 0 6-8 9Z" fill="#cbd3b3" stroke="#728264"/>
+<path d="m344 106 8 1m-13 19q4 7 14 6m-11-14q-4 6-2 9" stroke="#90a07d" stroke-width=".7"/>
+<!-- lounge chair, arms and stitched upholstered seat -->
+<g stroke="#5f7059" stroke-width="1.15"><path d="m182 169 6 1-6 20-3-1Zm49 4 5-1 7 18-4 1Zm-14-12 6-1 6 15-4 1Z" fill="#8e9b7d"/>
+<path d="m178 132 9-4q6-2 10 8l10 16 24-3q8-1 12 5l2 8-26 13-34-6Z" fill="#bac7a5"/>
+<path d="m181 131 7 1 17 27 32-7 7 5-32 13-26-5Z" fill="#dce1c6"/><path d="m181 131 6 31 23 6m-15-28 12 16 21-5" stroke-width=".7"/>
+<path d="m180 147 5-2 7 8 20 4 1 5-24-5Z" fill="#e7e9d2"/><path d="m196 140 3-1 12 10 20-4 2 4-24 5Z" fill="#e3e5ce"/>
+</g>
+<!-- ceramic pot and foliage -->
+<path d="M416 152q7-4 23-2l-4 15q-7 4-16 0Z" fill="#c7d1b3" stroke="#62775c"/><ellipse cx="427.5" cy="151.5" rx="11.5" ry="2.8" fill="#a7b497" stroke="#65765e"/>
+<g stroke="#687958" stroke-width="1.5"><path d="M426 151q0-35-3-58m3 44q12-24 21-35m-22 25q-14-18-20-28m19 7q7-18 7-29"/><use href="#bough" transform="translate(422 106) rotate(-44) scale(.82)"/><use href="#bough" transform="translate(429 92) rotate(9) scale(.78)"/><use href="#bough" transform="translate(418 119) rotate(-88) scale(.8)"/><use href="#bough" transform="translate(436 119) rotate(40) scale(.8)"/><use href="#bough" transform="translate(411 109) rotate(-68) scale(.67)"/><use href="#bough" transform="translate(443 108) rotate(21) scale(.64)"/></g>
+<!-- drafting measurements -->
+<g stroke="#859479" stroke-width=".65" opacity=".85"><path d="m126 32 179-32m-178 28v8M115 42v122m-4-120 8-2m-8 123 8-2m200 47 153-35m-156 33 4 6m150-42 4 6"/><path d="m92 177h13m-6-6v13m383-153h13m-6-6v13"/></g>
+</g></svg>

@@ -1,0 +1,8 @@
+'use client';
+import {useEffect,useState} from 'react';
+export default function Review(){
+ const [r,set]=useState<any>(),[message,msg]=useState(''),[comment,edit]=useState(''),[busy,wait]=useState(false);
+ async function load(decision?:string){wait(true);msg('');try{const [workspace,token]=location.hash.slice(1).split('/');const res=await fetch('/api/client-review?workspace='+encodeURIComponent(workspace),{method:decision?'POST':'GET',headers:{authorization:'Bearer '+token,'Content-Type':'application/json'},...(decision?{body:JSON.stringify({decision,comment})}:{})});const data=await res.json();if(!res.ok)throw Error(data.error);set(data)}catch(e:any){msg(e.message)}finally{wait(false)}}
+ useEffect(()=>{load()},[]);
+ return <main style={{maxWidth:680,margin:'8vh auto',padding:20}}><section className="panel"><small>Formworks · Client review</small><h1>{r?.kind||'Client review'}</h1>{r&&<><p>{r.clientName} · {r.number||'Version '+r.version}</p><h2>{r.title}</h2>{r.asset?<p><a className="link" href={r.asset} target="_blank" rel="noopener noreferrer">Open creative preview</a></p>:<p>Quoted fee {r.currency} {r.price} · Delivery {r.due}</p>}<p>Status · {r.status}</p>{r.comment&&<p>{r.comment}</p>}{r.status==='Pending'&&<><label className="field">Requested changes<textarea maxLength={1500} value={comment} onChange={e=>edit(e.target.value)}/></label><div className="actions"><button className="btn" disabled={busy} onClick={()=>load('Approved')}>Approve this version</button><button className="btn secondary" disabled={busy||!comment.trim()} onClick={()=>load('Changes requested')}>Request changes</button></div></>}</>}{message&&<p role="alert">{message}</p>}</section></main>;
+}

@@ -1,0 +1,19 @@
+'use client';
+import {useState} from 'react';
+import {logo} from './profile-image';
+type Row=Record<string,any>;
+export function Evidence({booking,save,busy}:any){
+ const [image,set]=useState(booking.evidence?.image||''),[err,E]=useState(''),[processing,W]=useState(false);
+ return <details><summary>Submit delivery evidence</summary><form className="fields" onSubmit={async e=>{e.preventDefault();const ok=await save('creatorEvidence',{...Object.fromEntries(new FormData(e.currentTarget)),id:booking.id,image});E(ok?'Evidence saved.':'Unable to save evidence. Check the links and try again.')}}>
+ <label className="field">Draft link<input name="draft" type="url" defaultValue={booking.evidence?.draft}/></label><label className="field">Published post link<input name="live" type="url" defaultValue={booking.evidence?.live}/></label>
+ <label className="field">Results screenshot<input type="file" accept="image/jpeg,image/png,image/webp" onChange={async e=>{const file=e.target.files?.[0];if(!file)return;W(true);try{if(file.size>8*1024*1024)throw Error('Image exceeds 8 MB.');set(await logo(file));E('')}catch(ex:any){E(ex.message)}finally{W(false)}}}/></label>{image&&<img src={image} width={120} alt="Results screenshot"/>}<button className="btn" disabled={busy||processing}>Save evidence</button><p role="status">{err}</p></form></details>
+}
+export function EvidenceLinks({e}:any){return e?<div>{e.draft&&<p><a className="link" href={e.draft} target="_blank" rel="noreferrer">View draft</a></p>}{e.live&&<p><a className="link" href={e.live} target="_blank" rel="noreferrer">View published post</a></p>}{e.image&&<details><summary>Results screenshot</summary><img src={e.image} alt="Creator results" style={{maxWidth:'100%'}}/></details>}</div>:<>Awaiting evidence</>}
+export function ReviewLinks({reviews,workspace,save}:any){return reviews.map((r:Row)=><article key={r.id}><strong>{r.number||'Version '+r.version} · {r.title}</strong><p>{r.status}{r.price!=null?' · '+(r.branch==='Dubai'?'AED ':'INR ')+r.price+' · Due '+r.due:''}{r.comment?' · '+r.comment:''}</p>{r.status==='Pending'&&r.expires>Date.now()&&<div className="fields"><label className="field">Private client link · copy to share<input readOnly onFocus={e=>e.target.select()} value={location.origin+'/client-review#'+workspace+'/'+r.token}/></label><button className="link" onClick={()=>save('cancelReview',{id:r.id})}>Cancel link</button></div>}{r.status==='Pending'&&r.expires<=Date.now()&&<p>Link expired</p>}</article>)}
+export function Workload({d,save}:any){
+ const now=new Date(),today=now.toLocaleDateString('en-CA',{timeZone:d.region==='Dubai'?'Asia/Dubai':'Asia/Kolkata'}),end=new Date(now.getTime()+7*86400000).toISOString().slice(0,10);
+ const staff=d.team.filter((x:Row)=>x.role!=='Super Admin');
+ return <details className="panel"><summary>Team workload &amp; leave</summary>{staff.map((e:Row)=>{const tasks=d.tasks.filter((t:Row)=>t.person===e.id&&t.status!=='Done');return <p key={e.id}><b>{e.name}</b> · {e.role} · {tasks.length} open · {tasks.filter((t:Row)=>t.due?.slice(0,10)>=today&&t.due?.slice(0,10)<end).length} due in 7 days</p>})}
+ {(d.staffLeave||[]).filter((l:Row)=>l.end>=today).map((l:Row)=><p key={l.id}>{staff.find((e:Row)=>e.id===l.owner)?.name} · Leave {l.start} to {l.end} <button className="link" onClick={()=>save('staffReturn',{id:l.id})}>Remove leave</button></p>)}
+ <form className="fw-flowform" onSubmit={e=>{e.preventDefault();save('staffLeave',Object.fromEntries(new FormData(e.currentTarget)))}}><label className="field">Employee<select name="owner" required>{staff.map((e:Row)=><option key={e.id} value={e.id}>{e.name}</option>)}</select></label><label className="field">First day<input type="date" name="start" required/></label><label className="field">Last day<input type="date" name="end" required/></label><button className="btn secondary">Record leave</button></form></details>
+}
