@@ -1,11 +1,37 @@
 {
-  "framework": "vite",
-  "buildCommand": "npm exec -- vite build --config preview/vite.config.mjs",
-  "outputDirectory": "dist-preview",
-  "rewrites": [
+  "framework": null,
+  "buildCommand": "",
+  "outputDirectory": "portal",
+  "redirects": [
     {
-      "source": "/(.*)",
-      "destination": "/index.html"
+      "source": "/login",
+      "destination": "https://formworks-studio-operations.foamychameleon16.chatgpt.site/login",
+      "permanent": false
+    },
+    {
+      "source": "/register",
+      "destination": "https://formworks-studio-operations.foamychameleon16.chatgpt.site/register",
+      "permanent": false
+    },
+    {
+      "source": "/recover",
+      "destination": "https://formworks-studio-operations.foamychameleon16.chatgpt.site/recover",
+      "permanent": false
+    },
+    {
+      "source": "/employee-login",
+      "destination": "https://formworks-studio-operations.foamychameleon16.chatgpt.site/employee-login",
+      "permanent": false
+    },
+    {
+      "source": "/reset-workspace",
+      "destination": "https://formworks-studio-operations.foamychameleon16.chatgpt.site/reset-workspace",
+      "permanent": false
+    },
+    {
+      "source": "/client-review",
+      "destination": "https://formworks-studio-operations.foamychameleon16.chatgpt.site/client-review",
+      "permanent": false
     }
   ]
 }
