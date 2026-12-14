@@ -41,8 +41,8 @@ export default function DemoAccess({ register }: { register: boolean }) {
         const salt = crypto.randomUUID();
         const company: Company = { name, email, branch: String(form.get('branch')), salt, verifier: await verifier(password, salt) };
         localStorage.setItem(prefix + email, JSON.stringify(company));
-        endDemo();
-        location.assign('/login?registered=1');
+        sessionStorage.setItem(session, email);
+        location.assign('/workspace');
       } else {
         if (!existing || await verifier(password, existing.salt) !== existing.verifier) throw Error('Check the demo email and password, or register on this browser first.');
         sessionStorage.setItem(session, email);
@@ -55,7 +55,7 @@ export default function DemoAccess({ register }: { register: boolean }) {
   }
   return <main className="onboard"><section className="onintro"><div className="brand"><span className="brandmark">F</span> Formworks</div><h1>Agency workspace</h1><AgencyArt/></section>
     <section className="onform"><div className="step-caption">Formworks demo</div><h2>{register ? 'Register a company' : 'Sign in to your demo'}</h2>
-    <p>{!register && new URLSearchParams(location.search).has('registered') ? 'Company registered. Sign in to open your workspace.' : 'Use a demo email and password. This account stays in this browser.'}</p>
+    <p>Use a demo email and password. This account stays in this browser.</p>
     <form onSubmit={submit}><div className="fields">{register && <><label className="field">Company name<input name="company" required maxLength={120}/></label>
     <label className="field">Primary office<select name="branch"><option>Dubai</option><option>Kerala</option></select></label></>}
     <label className="field">Demo admin email<input type="email" name="email" autoComplete="username" required/></label>
