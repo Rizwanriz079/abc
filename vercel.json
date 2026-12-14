@@ -1,0 +1,11 @@
+{
+  "framework": "vite",
+  "buildCommand": "npm exec -- vite build --config preview/vite.config.mjs",
+  "outputDirectory": "dist-preview",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
